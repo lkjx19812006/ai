@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2.5D 割草小游戏</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="hud">
+      <h1>2.5D 割草小游戏</h1>
+      <p>WASD / 方向键移动，空格冲刺。割光草地即可获胜！</p>
+      <p><span id="leftCount">0</span> / <span id="totalCount">0</span> 草丛剩余</p>
+      <p id="status">开始割草吧 🌿</p>
+    </div>
+    <canvas id="game" width="960" height="540"></canvas>
+    <script src="game.js"></script>
+  </body>
+</html>

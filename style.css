@@ -1,0 +1,49 @@
+:root {
+  color-scheme: dark;
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #1b2b2a 0%, #0f1716 55%, #0a0f0f 100%);
+  color: #ecf7f6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+}
+
+.hud {
+  width: min(960px, 95vw);
+  background: rgba(12, 20, 20, 0.8);
+  border: 1px solid #3f5f59;
+  border-radius: 10px;
+  padding: 10px 14px;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.35);
+}
+
+.hud h1 {
+  margin: 0 0 6px;
+  font-size: 1.15rem;
+}
+
+.hud p {
+  margin: 4px 0;
+  color: #cde6e3;
+}
+
+#status {
+  color: #90f7b8;
+  font-weight: 700;
+}
+
+canvas {
+  width: min(960px, 95vw);
+  height: auto;
+  border: 1px solid #456860;
+  border-radius: 12px;
+  background: #162220;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
